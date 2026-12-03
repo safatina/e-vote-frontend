@@ -6,8 +6,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   // Base URL untuk GitHub Pages
-  base: '/e-vote/',
-
+base: '/e-vote-frontend/',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
